@@ -1,0 +1,10 @@
+1997, Harry Potter e a Pedra Filosofal, J.K. Rowling, 7.0, lendo
+1954, A Sociedade do Anel, J.R.R. Tolkien, 10.0, lido
+1960, O Sol é para Todos, Harper Lee, 0.0, na fila
+2003, O Código Da Vinci, Dan Brown, 6.0, lendo
+1985, It – A Coisa, Stephen King, 3.0, lendo
+2011, A Dança dos Dragões, George R.R. Martin, 0.0, na fila
+2018, Minha História, Michelle Obama, 0.0, na fila
+2005, A Menina que Roubava Livros, Markus Zusak, 10.0, lido
+2012, A Culpa é das Estrelas, John Green, 0.0, lido
+2015, A Garota no Trem, Paula Hawkins, 6.0, lendo
